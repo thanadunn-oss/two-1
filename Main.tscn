@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bc04jgq832nvc"]
+
+[ext_resource type="Script" uid="uid://bml21q6iedb32" path="res://Main.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dm5jrnxmxnuof" path="res://Ball.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://3pqtf7hgx3dt" path="res://wall_2.tscn" id="3_cm0pq"]
+
+[node name="Main" type="Node" unique_id=218989429]
+script = ExtResource("1")
+Ball = ExtResource("2")
+
+[node name="WallContainer" type="Node" parent="." unique_id=1874660141]
+
+[node name="Wall2" parent="." unique_id=1456418851 instance=ExtResource("3_cm0pq")]
+
+[node name="Wall3" parent="." unique_id=332718559 instance=ExtResource("3_cm0pq")]
+
+[node name="Wall4" parent="." unique_id=795595384 instance=ExtResource("3_cm0pq")]
+
+[node name="Wall5" parent="." unique_id=512815364 instance=ExtResource("3_cm0pq")]
+
+[node name="Wall6" parent="." unique_id=499314197 instance=ExtResource("3_cm0pq")]
+
+[node name="Wall7" parent="." unique_id=979466676 instance=ExtResource("3_cm0pq")]
+
+[node name="Wall8" parent="." unique_id=1105161934 instance=ExtResource("3_cm0pq")]

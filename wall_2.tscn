@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://3pqtf7hgx3dt"]
+
+[ext_resource type="Texture2D" uid="uid://dkq1swbmmxmbq" path="res://assets/Bouncy Platform Long.png" id="1_jqwry"]
+[ext_resource type="Texture2D" uid="uid://c8c6segh5b2vq" path="res://world-cup-2018-222.png" id="2_n3kr5"]
+[ext_resource type="Texture2D" uid="uid://mp3s4rm8sho3" path="res://images.jpg" id="3_ftsvi"]
+
+[sub_resource type="PhysicsMaterial" id="1"]
+bounce = 0.5
+
+[sub_resource type="CapsuleShape2D" id="2"]
+radius = 28.7617
+height = 309.37
+
+[node name="Wall2" type="StaticBody2D" unique_id=1456418851]
+rotation = -0.264907
+physics_material_override = SubResource("1")
+
+[node name="Images" type="Sprite2D" parent="." unique_id=679903461]
+position = Vector2(470.86993, 461.62463)
+rotation = 0.27135897
+scale = Vector2(1.4344734, 1.8835485)
+texture = ExtResource("3_ftsvi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1903274790]
+texture = ExtResource("1_jqwry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1228389667]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="WorldCup2018222" type="Sprite2D" parent="." unique_id=1752246522]
+position = Vector2(919.87244, 596.6537)
+rotation = 0.26128727
+scale = Vector2(0.9213553, 0.9213553)
+texture = ExtResource("2_n3kr5")

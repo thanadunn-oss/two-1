@@ -1,0 +1,16 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1784000729
+Ball.tscn::PackedScene::8064037037699315273::1782793004::0::1::::<><><>0<>0<><>::uid://bm24nx7hsc37t::::res://Image_25690623_101801_465.png
+icon.svg::CompressedTexture2D::7951457360396824501::1782787517::1782787522::1::::<><><>0<>0<>89ab6497392c9f9c98d525f651af4900<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+images.jpg::CompressedTexture2D::874965560083903860::1782789761::1782789761::1::::<><><>0<>0<>8a8c4c8814bc8eba595d11c127b5e80e<>res://.godot/imported/images.jpg-828aec76970545e387c8e5ec74aa0b53.ctex::
+Image_25690623_101801_465.png::CompressedTexture2D::3286210272633103443::1782788127::1782788128::1::::<><><>0<>0<>a24f95609c35b3822e1f8a6aa0a67146<>res://.godot/imported/Image_25690623_101801_465.png-64c705657938c2001dd8c2be3b7fbe05.ctex::
+Main.gd::GDScript::3253081640721857007::1782787517::0::1::::<>Node<><>0<>0<><>::
+Main.tscn::PackedScene::2580185021150866616::1782793833::0::1::::<><><>0<>0<><>::uid://bml21q6iedb32::::res://Main.gd<>uid://dm5jrnxmxnuof::::res://Ball.tscn<>uid://3pqtf7hgx3dt::::res://wall_2.tscn
+README.md::TextFile::-1::1782787517::0::1::::<><><>0<>0<><>::
+wall.tscn::PackedScene::6675928878973697892::1782793194::0::1::::<><><>0<>0<><>::uid://c8c6segh5b2vq::::res://world-cup-2018-222.png
+wall_2.tscn::PackedScene::1997259002521754337::1782795119::0::1::::<><><>0<>0<><>::uid://dkq1swbmmxmbq::::res://assets/Bouncy Platform Long.png<>uid://c8c6segh5b2vq::::res://world-cup-2018-222.png<>uid://mp3s4rm8sho3::::res://images.jpg
+world-cup-2018-222.png::CompressedTexture2D::7095116553735875214::1782789252::1782789253::1::::<><><>0<>0<>ca70783edaac8618beac0b9a01cde6fb<>res://.godot/imported/world-cup-2018-222.png-6ed49644ff427ed01ac7d6d74b9d3ae6.ctex::
+::res://assets/::1782787522
+ballBlue_10.png::CompressedTexture2D::8698298520458212912::1782787517::1782787522::1::::<><><>0<>0<>0c763170a79ad99eedbeeb4d88792545<>res://.godot/imported/ballBlue_10.png-a6ac20f1eeff46860499a0f8c7bba4ff.ctex::
+Bouncy Platform Long.png::CompressedTexture2D::7895792475247486234::1782787517::1782787522::1::::<><><>0<>0<>31118e1e1499f35295f49355ab77bcfe<>res://.godot/imported/Bouncy Platform Long.png-9b2628c180785c5ec622adb5c4ee7b17.ctex::
+Bouncy Platform Medium.png::CompressedTexture2D::3192301516354317244::1782787517::1782787522::1::::<><><>0<>0<>f1225ecbb5f27ac74a634ecf21c01a09<>res://.godot/imported/Bouncy Platform Medium.png-7896338a5f44da1e83084c154a3c4a9e.ctex::
